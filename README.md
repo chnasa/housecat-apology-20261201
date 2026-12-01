@@ -16,7 +16,7 @@ npx tsx main.ts
 
 ## The line
 
-> Sorry, but the Ctrl key kept bragging, so I drowned it in your coffee.
+> Sorry, but the Ctrl key kept bragging, so I drowned it in your coffee with one paw.
 
 ---
 
