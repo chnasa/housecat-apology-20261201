@@ -16,7 +16,7 @@ npx tsx main.ts
 
 ## The line
 
-> Sorry, the Ctrl key kept bragging, so I spilled coffee on the keyboard with one paw.
+> Sorry, the Ctrl key kept bragging, so I spilled coffee on the keyboard with one paw, on purpose.
 
 ---
 
