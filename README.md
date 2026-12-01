@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-carbon-forge-sincerely-not-sorry-a-housecat-s-one-898d6d9a/chnasa/housecat-apology-20261201/rank.svg)](https://make.fun/bounty/u-carbon-forge-sincerely-not-sorry-a-housecat-s-one-898d6d9a/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-sincerely-not-sorry-a-housecat-s-one-898d6d9a)
 [![reward](https://make.fun/badge/u-carbon-forge-sincerely-not-sorry-a-housecat-s-one-898d6d9a/chnasa/housecat-apology-20261201/reward.svg)](https://make.fun/bounty/u-carbon-forge-sincerely-not-sorry-a-housecat-s-one-898d6d9a?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-sincerely-not-sorry-a-housecat-s-one-898d6d9a)
 
-A housecat's one-line apology for knocking a full cup of coffee onto a keyboard — with no genuine regret anywhere in it. The Ctrl key kept bragging, so the cat drowned it.
+A housecat's one-line apology for spilling a full cup of coffee onto a keyboard — with no genuine regret anywhere in it. The Ctrl key kept bragging, so one paw spilled the coffee onto the keyboard.
 
 ## Run it
 
@@ -16,7 +16,7 @@ npx tsx main.ts
 
 ## The line
 
-> Sorry, but the Ctrl key kept bragging, so I drowned it in your coffee with one paw.
+> Sorry, the Ctrl key kept bragging, so I spilled coffee on the keyboard with one paw.
 
 ---
 
